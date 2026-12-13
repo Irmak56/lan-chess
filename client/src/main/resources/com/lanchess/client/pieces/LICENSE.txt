@@ -1,0 +1,5 @@
+Chess piece images ("cburnett" set)
+Author: Colin M.L. Burnett (https://en.wikipedia.org/wiki/User:Cburnett)
+License: Creative Commons Attribution-ShareAlike 3.0 Unported
+         https://creativecommons.org/licenses/by-sa/3.0/
+Files taken unmodified from https://github.com/lichess-org/lila/tree/master/public/piece/cburnett
